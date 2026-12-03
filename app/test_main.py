@@ -17,11 +17,11 @@ from app.main import can_access_google_page
 @mock.patch("app.main.has_internet_connection")
 @mock.patch("app.main.valid_google_url")
 def test_can_access_google_page(
-    mock_valid_url,
-    mock_internet,
-    url_valid,
-    internet,
-    expected,
+    mock_valid_url: bool,
+    mock_internet: bool,
+    url_valid: bool,
+    internet: bool,
+    expected: str,
 ):
     mock_valid_url.return_value = url_valid
     mock_internet.return_value = internet
