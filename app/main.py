@@ -1,4 +1,5 @@
 import datetime
+
 import requests
 
 
@@ -15,5 +16,4 @@ def has_internet_connection() -> bool:
 def can_access_google_page(url: str) -> str:
     if has_internet_connection() and valid_google_url(url):
         return "Accessible"
-    else:
-        return "Not accessible"
+    return "Not accessible"
