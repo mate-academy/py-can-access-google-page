@@ -15,7 +15,7 @@ from unittest import mock
 )
 @mock.patch("app.main.has_internet_connection")
 @mock.patch("app.main.valid_google_url")
-def can_access_google_page(
+def test_can_access_google_page_status(
         mock_valid_url: mock.MagicMock,
         mock_has_connection: mock.MagicMock,
         valid_url: bool,
