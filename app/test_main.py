@@ -12,7 +12,7 @@ def test_should_return_accessible(
     valid_google_url_mock.return_value = True
     has_internet_connection.return_value = True
     result = main_module.can_access_google_page("https://www.google.com")
-    valid_google_url_mock.assert_called_once()
+    valid_google_url_mock.assert_called_once_with("https://www.google.com")
     has_internet_connection.assert_called_once()
     assert result == "Accessible"
 
