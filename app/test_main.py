@@ -3,7 +3,7 @@ from pytest import MonkeyPatch
 import app.main as main
 
 
-def test_can_access_google_page(monkeypatch: MonkeyPatch) -> None:
+def test_url_and_internet_return_true(monkeypatch: MonkeyPatch) -> None:
     monkeypatch.setattr(main, "has_internet_connection", lambda: True)
     monkeypatch.setattr(main, "valid_google_url", lambda url: True)
     assert main.can_access_google_page("") == "Accessible"
