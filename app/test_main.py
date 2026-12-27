@@ -25,5 +25,4 @@ def test_can_access_google_page(
 ) -> None:
     mock_has_internet.return_value = has_internet
     mock_valid_url.return_value = is_valid_url
-
     assert main.can_access_google_page("https://www.google.com") == expected
