@@ -15,7 +15,7 @@ from app.main import can_access_google_page
         [False, False, "Not accessible"],
     ),
 )
-def test_open(
+def test_accessibility_by_url_validity_and_internet_availability(
         mock_internet: Any,
         mock_valid_url: Any,
         is_valid: bool,
